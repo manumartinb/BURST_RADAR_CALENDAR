@@ -2,20 +2,20 @@
   "meta": {
     "date_min": "2020-01-02",
     "date_max": "2026-06-09",
-    "chart_date_max": "2026-12-07",
-    "chart_n_days": 1744,
+    "chart_date_max": "2026-12-08",
+    "chart_n_days": 1745,
     "study_date": "2026-06-10",
     "r_pool_frozen": 0.3901,
     "n_trades_frozen": 3375
   },
   "latest": {
-    "date": "2026-12-07",
-    "radar": 22.9,
+    "date": "2026-12-08",
+    "radar": 22.5,
     "regime": "AMBAR",
-    "cal_ratio": 1.0114,
-    "iv_front": 15.13,
+    "cal_ratio": 1.0121,
+    "iv_front": 15.14,
     "iv_back": 14.96,
-    "days_in_regime": 6
+    "days_in_regime": 7
   },
   "series": [
     {
@@ -8735,7 +8735,12 @@
     },
     {
       "t": "2026-12-07",
-      "radar": 22.86,
+      "radar": 29.32,
+      "spx": 7240.42
+    },
+    {
+      "t": "2026-12-08",
+      "radar": 22.55,
       "spx": null
     }
   ],
