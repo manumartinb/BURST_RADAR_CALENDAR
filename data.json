@@ -10,11 +10,11 @@
   },
   "latest": {
     "date": "2026-12-17",
-    "radar": 28.9,
+    "radar": 31.5,
     "regime": "AMBAR",
-    "cal_ratio": 1.0044,
-    "iv_front": 15.31,
-    "iv_back": 15.25,
+    "cal_ratio": 1.0017,
+    "iv_front": 15.22,
+    "iv_back": 15.19,
     "days_in_regime": 1
   },
   "series": [
@@ -8771,11 +8771,11 @@
     {
       "t": "2026-12-16",
       "radar": 19.73,
-      "spx": null
+      "spx": 6974.08
     },
     {
       "t": "2026-12-17",
-      "radar": 28.86,
+      "radar": 31.5,
       "spx": null
     }
   ],
